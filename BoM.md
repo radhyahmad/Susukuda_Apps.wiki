@@ -6,5 +6,5 @@
 6. Power Supply 5V 3A for Raspberry
 7. Step Down Module for Node Sensor
 8. MG-811 CO2 Sensor
-9. temperature sensor ds18b20
+9. Temperature sensor ds18b20
 10. Peltier Module 12706
