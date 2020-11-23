@@ -1,4 +1,4 @@
-1. ESP32 Lolin32
+![Lolin32 ESP32](https://www.communica.co.za/products/bmt-wemos-lolin-esp32)1. ESP32 Lolin32
 2. Extension Board
 3. Industrial SHT20 (Air Temperature and Humidity Sensor)
 4. Raspberry Pi 3 Model+
