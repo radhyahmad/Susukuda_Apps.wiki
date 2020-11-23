@@ -5,9 +5,9 @@ It could be used for a long time in dairy farms to approach the supply chain. Wi
 
 **Value:**
 1. Simplifying the time-consuming process of storage monitoring.
-2. Enhance quality control.
+2. Improve quality control.
 3. Minimizing human errors. 
-4. Optimizing precision.
+4. Optimizing precision and better practice.
 
 **Impact:**
 1. Help dairy farmers grow their business, by improving the safety of their products.
