@@ -1,3 +1,5 @@
+**BOM**
+
 1. ESP32 Lolin32 
 2. Extension Board
 3. Industrial SHT20 (Air Temperature and Humidity Sensor)
