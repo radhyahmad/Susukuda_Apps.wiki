@@ -17,11 +17,12 @@ We have developed IoT and IOTA integration to measure CO2, air temperature, air 
 
 Value:
 
-Simplifying the time-consuming process of storage monitoring.
-Improve quality control.
-Minimizing human errors.
-Optimizing precision and better practice.
+1. Simplifying the time-consuming process of storage monitoring.
+2. Improve quality control.
+3. Minimizing human errors.
+4. Optimizing precision and better practice.
+
 Impact:
 
-Help dairy farmers grow their business, by improving the safety of their products.
-Provides dairy farms with the ability to monitor, organize and face any imminent risk, by alerting on time and suggesting them corrective action that have to be done to avoid any product spoilage.
+1. Help dairy farmers grow their business, by improving the safety of their products.
+2. Provides dairy farms with the ability to monitor, organize and face any imminent risk, by alerting on time and suggesting them corrective action that have to be done to avoid any product spoilage.
