@@ -73,7 +73,7 @@ sht20.measure_all();
 
 ***
 
-And sending the data to the MQTT broker every 15 seconds is:
+And sending the data to the MQTT broker with publishTopic[] = "iot2tangle/sensor/susukuda" every 15 seconds is:
 
 
 ***
