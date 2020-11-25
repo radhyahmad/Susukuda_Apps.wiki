@@ -57,3 +57,4 @@ by following the schematic below, you can do step-down the voltage from 24V to t
 ![A](https://github.com/radhyahmad/Susukuda_Apps/blob/main/Images/IMG_20201125_052149.jpg)
 
 ![B](https://github.com/radhyahmad/Susukuda_Apps/blob/main/Images/IMG_20201125_052215.jpg)
+![demo](https://github.com/radhyahmad/Susukuda_Apps/blob/main/Images/IMG-20201125-WA0022.jpeg)
