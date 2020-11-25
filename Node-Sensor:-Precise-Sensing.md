@@ -51,3 +51,12 @@ By using SHT20 sensors, you have to do wiring on the I2C protocol between the se
 by following the schematic below, you can do step-down the voltage from 24V to the 5V, connecting to wemos32.
 
 ![step down](https://github.com/radhyahmad/Susukuda_Apps/blob/main/Images/step%20down.jpg)
+
+
+**IoT precise Sensing Device**
+> All System
+***
+
+![A](https://github.com/radhyahmad/Susukuda_Apps/blob/main/Images/IMG_20201125_052149.jpg)
+
+![B](https://github.com/radhyahmad/Susukuda_Apps/blob/main/Images/IMG_20201125_052215.jpg)
