@@ -5,6 +5,8 @@ Susukuda_apps infrastructure is a network sensor system consisting of the ESP32 
 
 By using IOTA, the monitoring and control system is also directly connected and recorded in the cloud database. All data from the sensors connected to cloud computing is visualized in time-series data. The application process is used to manage all of the data in the database in order to access device id, location, production activity details, and local time. Real-time data of all processes can be visualized using either a mobile application or web dashboards. Streams-mqtt-gateway-master is source code for data streams to the tangle, you can download on https://github.com/iot2tangle/Streams-mqtt-gateway.
 
+Pool server is a worker getting data from IOT2Tangle every 1 hour where main node always perform to process the data from IoT2Tangle.
+
 ![Running Rust](https://github.com/radhyahmad/Susukuda_Apps/blob/main/Images/IMG_20201121_184229.jpg)
 
 ![A](https://github.com/radhyahmad/Susukuda_Apps/blob/main/Images/Screenshot%20from%202020-11-23%2004-11-26.png)
