@@ -1,2 +1,4 @@
 **Dashboard of Data Visualization**
 
+[https://github.com/radhyahmad/Susukuda_Apps/blob/main/PDF%20IoT2Tangle/Pooling%20Data%20Server%20Deploy%20-%20101.pdf](JS)
+
