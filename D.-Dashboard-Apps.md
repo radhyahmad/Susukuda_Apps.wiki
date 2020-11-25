@@ -2,4 +2,4 @@
 
 [https://github.com/radhyahmad/Susukuda_Apps/blob/main/PDF%20IoT2Tangle/Pooling%20Data%20Server%20Deploy%20-%20101.pdf](JS)
 
-You can use the folder https://github.com/radhyahmad/Susukuda_Apps/tree/main/susukuda-dashboard-master(fixed%20bug)
+You can read the folder https://github.com/radhyahmad/Susukuda_Apps/tree/main/susukuda-dashboard-master(fixed%20bug)
