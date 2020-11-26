@@ -1,10 +1,12 @@
 Welcome to the Susukuda_Apps wiki!
 
-**Problem**
+**Introduction**
 
 The consumption of milk and dairy products continues to increase rapidly in Indonesia, creating an attractive market for local producers and foreign exporters. While inadequate road and rail links and a lack of cold storage facilities still pose logistical challenges for overland transportation of perishable goods, the expansion of modern retail (See Indonesia’s Retail Boom is Far From Over) across the island nation is giving ever more consumers access to fresh dairy products.
 
 Almost all Indonesian milk originates on the Island of Java, the country's main island in terms of population and economic activity. East Java has seen particularly fast growth in the number of milk cows and the dairy industry in recent years. Domestic milk production is dominated by smallholders who usually own no more than five cows and are members of dairy cooperatives. The latter collect the milk and sell it to processing companies. The small scale and often poor equipment of local dairy farms are partly to blame for a low degree of efficiency and inferior milk quality by international comparison. Also, farmers tend to apply sub-optimal production methods for the feeding and nutrition of the cows and use domestic cattle breeds that produce inferior yields.
+
+**Problem**
 
 Indonesian dairy production is challenged by low productivity and high impact on the environment. This is due to poor manure management, poor feeding, poor reproduction, and animal health problems. Wageningen UR Livestock Research, together with its partners, works on increasing the sustainability of smallholder dairy farms in West Java. (https://www.wur.nl/en/project/Sustainable-Intensification-of-Dairy-Production-Indonesia.htm)
 
