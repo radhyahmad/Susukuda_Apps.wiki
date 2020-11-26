@@ -4,6 +4,8 @@ IoT2Tangle file https://github.com/radhyahmad/Susukuda_Apps/tree/main/IoT2Tangle
 
 This project is to aim at how to use ESP32 built-in WiFi as internet connectivity with IoT MQTT protocol standard. I wrote code in Arduino IDE and use **Pubsubclient** to send the data to the MQTT broker, using JSON packet data at ArduinoJson library. It has been successfully sent to raspberry Pi 3+ as an MQTT broker every 15 seconds.
 
+Setting up folder on the platformIO, please watch this video: [https://www.youtube.com/watch?v=3oK5caRKEcQ](https://www.youtube.com/watch?v=3oK5caRKEcQ)
+
 All libraries of sensors could be used **"uFire_SHT20.h" for SHT20, "OneWire.h", and "DallasTemperature.h"** for DS18B20 liquid temperature sensor.
 
 The struct of sensing is 
